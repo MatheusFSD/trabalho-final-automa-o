@@ -1,0 +1,15 @@
+poi_spawner:
+  ros__parameters:
+    use_sim_time: true
+    spawn_period: 15.0
+    obstacle_clearance: 0.30
+    robot_radius: 0.22
+    min_poi_distance: 0.60
+    min_robot_distance: 0.50
+
+poi_collector:
+  ros__parameters:
+    use_sim_time: true
+    collect_radius: 0.30
+    switch_margin: 0.20
+    ignore_time: 20.0

@@ -1,0 +1,5 @@
+# Pede para marcar um POI como coletado
+uint32 id
+---
+bool success
+string message
